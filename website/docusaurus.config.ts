@@ -66,6 +66,7 @@ const config: Config = {
     [
       'classic',
       {
+        gtag: { trackingID: 'G-9F7PC1GVYE' },
         docs: {
           sidebarPath: './sidebars.ts',
           editUrl: 'https://github.com/sjquant/flopha/tree/main/website/',
